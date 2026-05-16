@@ -8,4 +8,4 @@
 
 ## 项目
 
-我维护着一个Web面板项目,饰品Mcsm面板,可以让普通用户也能轻松管理面板,使用复杂功能但是更安全,适合商业出租使用 [EasySell]((https://github.com/kqjs5174/Wmp)
+我维护着一个Web面板项目,饰品Mcsm面板,可以让普通用户也能轻松管理面板,使用复杂功能但是更安全,适合商业出租使用 [EasySell](https://github.com/kqjs5174/Wmp)
